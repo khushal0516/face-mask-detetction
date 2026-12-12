@@ -1,0 +1,69 @@
+{
+  "arch": "cnn",
+  "img_size": 128,
+  "class_names": [
+    "with_mask",
+    "without_mask"
+  ],
+  "mask_class_index": 0,
+  "normalization": "in_model",
+  "mask_threshold": 0.5076824426651001,
+  "trained_at_utc": "2026-12-12T10:46:02+00:00",
+  "tensorflow_version": "2.22.0",
+  "dataset": {
+    "without_mask": 1930,
+    "with_mask": 2164
+  },
+  "training": {
+    "epochs_requested": 15,
+    "fine_tune_epochs": 0,
+    "image_size": 128,
+    "batch_size": 32,
+    "seed": 42,
+    "seconds": 681.4
+  },
+  "validation": {
+    "accuracy": 0.967479674796748,
+    "precision_mask": 0.9692307692307692,
+    "recall_mask": 0.9692307692307692,
+    "f1_mask": 0.9692307692307692,
+    "roc_auc": 0.9923501326259947,
+    "confusion_matrix": [
+      [
+        280,
+        10
+      ],
+      [
+        10,
+        315
+      ]
+    ],
+    "validation_samples": 615,
+    "per_class": {
+      "without_mask": {
+        "precision": 0.9655172413793104,
+        "recall": 0.9655172413793104,
+        "f1-score": 0.9655172413793104,
+        "support": 290.0
+      },
+      "with_mask": {
+        "precision": 0.9692307692307692,
+        "recall": 0.9692307692307692,
+        "f1-score": 0.9692307692307692,
+        "support": 325.0
+      }
+    },
+    "threshold": 0.5076824426651001,
+    "threshold_0_5": {
+      "accuracy": 0.9658536585365853,
+      "precision_mask": 0.9662576687116564,
+      "recall_mask": 0.9692307692307692,
+      "f1_mask": 0.967741935483871
+    }
+  },
+  "files": {
+    "model": "mask_detector.keras",
+    "history_plot": "training_history.png",
+    "confusion_matrix_plot": "confusion_matrix.png"
+  }
+}

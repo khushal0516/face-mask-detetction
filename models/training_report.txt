@@ -1,0 +1,27 @@
+Face Mask Detector - Training Report
+======================================
+Model        : C:\Users\asus\OneDrive\Desktop\face detection\models\mask_detector.keras
+Architecture : cnn
+Input size   : 128x128
+Classes      : with_mask, without_mask
+Training time: 11.4 min
+
+Validation accuracy : 96.75%
+Mask precision      : 96.92%
+Mask recall         : 96.92%
+Mask F1             : 96.92%
+ROC AUC             : 0.9924
+Mask threshold      : 0.508
+
+Confusion matrix (rows=true, cols=predicted, order=[no mask, mask]):
+[[280  10]
+ [ 10 315]]
+
+              precision    recall  f1-score   support
+
+without_mask       0.97      0.97      0.97       290
+   with_mask       0.97      0.97      0.97       325
+
+    accuracy                           0.97       615
+   macro avg       0.97      0.97      0.97       615
+weighted avg       0.97      0.97      0.97       615

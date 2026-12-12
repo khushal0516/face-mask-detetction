@@ -1,0 +1,10 @@
+# Core runtime
+tensorflow-cpu>=2.16,<2.23
+opencv-python>=4.9,<5
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+pillow>=10.0
+
+# Web demo
+streamlit>=1.35

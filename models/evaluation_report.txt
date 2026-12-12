@@ -1,0 +1,8 @@
+Face Mask Detector - Evaluation
+Model      : C:\Users\asus\OneDrive\Desktop\face detection\models\mask_detector.keras
+Threshold  : 0.508
+Accuracy   : 96.75%
+Mask F1    : 96.92%
+ROC AUC    : 0.9924
+Samples    : 615
+Confusion  : [[280, 10], [10, 315]] (rows=true [no mask, mask])
